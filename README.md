@@ -32,14 +32,10 @@ You can find my CV [here](https://drive.google.com/file/d/1EPOx48KmueGcVIA6ZWRl7
 
 ### 🔬 Economics Research
 
-**Focus Areas:** International Trade • Environmental Economics • Industrial Organization 
-
-My research interests connect international trade, environmental economics, and industrial organisation to inform the design of sustainability-focused trade policies. My current research examines how carbon border adjustments reshape international trade and production. I trace three channels: how border carbon costs propagate through supply chains (production networks), how multinationals respond through location, abatement, and investment decisions (firm behaviour), and how reduced import competition affects domestic market power and green innovation (market structure).
-
-**Repositories:** Replication packages (usually in R) • Code for published & working papers
+**Focus Areas:** International Trade • Environmental Economics • Spatial Economics 
 
 ---
-
+<!---
 ### 🤖 Data Science Projects (by industry)
 
 - 📱 **Tech** | [Predicting Open-Source Project Success](https://github.com/jamiubadmusng/opensource-success-predictor)
@@ -61,7 +57,7 @@ My research interests connect international trade, environmental economics, and 
 ![GitHub](https://img.shields.io/badge/github-repo-blue?logo=github)
 
 ---
-
+--->
 <p align="center"><i>Bridging economic theory with data-driven insights</i></p>
 
 
